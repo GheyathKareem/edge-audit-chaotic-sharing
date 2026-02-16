@@ -1,0 +1,17 @@
+k,v
+block_size,1024
+num_blocks,500
+t,3
+n,4
+seed,42
+rep,0
+audit_ok,True
+do_total,0.22714740270748734
+do_avg,0.0004542948054149747
+edge_total,0.49692769604735076
+edge_avg,0.0009938553920947016
+edge_proof_time,0.00014950009062886238
+cloud_proof_time,0.00011710007674992085
+verify_time,0.004662699997425079
+storage_bytes,16960000
+ram_MB_peak,98.86328125

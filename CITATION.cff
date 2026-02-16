@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Edge-Assisted Data Integrity Auditing with Chaotic Secret Sharing"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: "Al-Mamoori"
+    given-names: "GheyathKareemGhanam"
+date-released: 2026
+license: MIT
